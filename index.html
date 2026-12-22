@@ -1,0 +1,287 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Christmas Surprise for Blossom ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(160deg, #071b16, #102b23, #260c17);
+    color: white;
+    min-height: 100vh;
+    overflow-x: hidden;
+    text-align: center;
+}
+
+.snow {
+    position: fixed;
+    top: -10px;
+    color: white;
+    pointer-events: none;
+    animation: fall linear infinite;
+    z-index: 5;
+}
+
+@keyframes fall {
+    to { transform: translateY(110vh); }
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: 60px auto;
+    padding: 35px 22px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 25px;
+    box-shadow: 0 0 35px rgba(0,0,0,0.4);
+    backdrop-filter: blur(8px);
+    position: relative;
+    z-index: 2;
+}
+
+.small {
+    color: #e8c77c;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(35px, 9vw, 55px);
+    color: #f3d28a;
+    margin: 15px 0;
+}
+
+.name {
+    color: #ff829c;
+    font-style: italic;
+}
+
+.tree {
+    font-size: 75px;
+    margin: 20px 0;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { filter: drop-shadow(0 0 5px gold); }
+    to { filter: drop-shadow(0 0 25px gold); }
+}
+
+.intro {
+    line-height: 1.9;
+    color: #f0e9df;
+    margin: 20px 0;
+    font-size: 16px;
+}
+
+button {
+    background: linear-gradient(45deg, #a51d38, #e94e68);
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 12px 5px;
+    transition: 0.3s;
+    box-shadow: 0 5px 18px #0005;
+}
+
+button:hover {
+    transform: scale(1.06);
+}
+
+.letter {
+    display: none;
+    text-align: left;
+    margin-top: 30px;
+    padding: 25px 20px;
+    background: #fff8e9;
+    color: #49322b;
+    border-radius: 15px;
+    line-height: 1.9;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.letter h2 {
+    text-align: center;
+    color: #a51d38;
+    margin-bottom: 20px;
+}
+
+.letter p {
+    margin-bottom: 16px;
+}
+
+.signature {
+    text-align: right;
+    color: #a51d38;
+    font-style: italic;
+    margin-top: 25px;
+}
+
+.footer {
+    margin-top: 35px;
+    color: #e8c77c;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.heart {
+    color: #ff829c;
+    font-size: 22px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="small">A LITTLE CHRISTMAS SURPRISE</div>
+
+    <div class="tree">🎄</div>
+
+    <h1>Merry Christmas</h1>
+
+    <h1 class="name">Blossom ❤️</h1>
+
+    <p class="intro">
+        If I could wrap one thing in a gift box this Christmas,
+        it would be all the happiness and beautiful moments
+        I wish for you.
+        <br><br>
+        We may be miles apart, but that doesn't make
+        you any less special.
+    </p>
+
+    <p class="heart">❄️ ❤️ ❄️</p>
+
+    <button onclick="openGift()">
+        🎁 Open Your Christmas Gift
+    </button>
+
+    <div class="letter" id="letter">
+
+        <h2>Dear Blossom ❤️</h2>
+
+        <p>
+            Merry Christmas to one of the most special people
+            in my life.
+        </p>
+
+        <p>
+            I honestly don't know how to put everything into
+            words, but I want you to know that I'm genuinely
+            grateful to have you in my life.
+        </p>
+
+        <p>
+            You're more than just a friend to me.
+            You're someone whose presence makes ordinary
+            days feel a little more beautiful.
+            Your smile, your personality, and the little
+            things that make you who you are mean a lot to me.
+        </p>
+
+        <p>
+            I know distance keeps us from sharing some moments
+            together, and sometimes I wish things were different.
+            But even from far away, I hope you never forget
+            how much you are appreciated.
+        </p>
+
+        <p>
+            This Christmas, I wish you happiness, peace,
+            laughter, answered prayers, and everything beautiful
+            that your heart deserves.
+        </p>
+
+        <p>
+            Thank you for being Blossom.
+            Thank you for being my friend.
+            And thank you for being someone I wouldn't want
+            to lose.
+        </p>
+
+        <p>
+            No matter how many miles separate us,
+            I'm sending you a little Christmas love
+            from my side of the world to yours.
+        </p>
+
+        <p>
+            Keep being amazing. Never stop smiling.
+            You deserve so many beautiful things.
+        </p>
+
+        <p class="signature">
+            With lots of appreciation ❤️<br>
+            From someone who thinks you're special.
+        </p>
+
+    </div>
+
+    <div class="footer">
+        Made with ❤️ just for Blossom<br>
+        Christmas 2026 🎄
+        Lovingly from Caleb🖤♥️
+    </div>
+
+</div>
+
+<script>
+
+// Falling snow
+function createSnow() {
+    const snow = document.createElement("div");
+    snow.className = "snow";
+    snow.innerHTML = "❄";
+
+    snow.style.left = Math.random() * 100 + "vw";
+    snow.style.fontSize = (Math.random() * 12 + 10) + "px";
+    snow.style.opacity = Math.random();
+    snow.style.animationDuration = (Math.random() * 5 + 5) + "s";
+
+    document.body.appendChild(snow);
+
+    setTimeout(() => {
+        snow.remove();
+    }, 10000);
+}
+
+setInterval(createSnow, 180);
+
+// Open the Christmas gift
+function openGift() {
+    const letter = document.getElementById("letter");
+
+    letter.style.display = "block";
+
+    letter.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+
+</script>
+
+</body>
+</html>
